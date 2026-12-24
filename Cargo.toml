@@ -4,7 +4,7 @@ version = "0.8.4"
 edition = "2024"
 description = "Library to interact with environment variables of soaricarus"
 license = "MIT"
-rust-version = "1.95"
+rust-version = "1.100.0"
 
 [dependencies]
 dotenvy = { version = "0.15.7" }
